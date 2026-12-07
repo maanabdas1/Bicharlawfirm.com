@@ -1,0 +1,8 @@
+{
+  "name": "Bichar Law Firm — Advocate Sourav Das",
+  "description": "Official chambers website for Bichar Law Firm and Advocate Sourav Das, LLB, LLM (Advocate and Legal Adviser) in Dhanmondi, Dhaka. Explore legal services and book a consultation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
